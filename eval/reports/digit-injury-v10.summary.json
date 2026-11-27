@@ -1,0 +1,80 @@
+{
+  "status": "PROVISIONAL synthetic partial-annotation results; not clinical accuracy",
+  "texts": 14,
+  "extraction_successes": 14,
+  "extraction_failures": 0,
+  "target_counts": {
+    "yes_total": 14,
+    "yes_correct": 14
+  },
+  "checks": 100,
+  "checks_correct": 97,
+  "texts_with_all_annotated_checks_correct": 11,
+  "false_assertions_on_expected_unknown": 3,
+  "raw_known_observations_all_attempts": 44,
+  "raw_nonverbatim_quotes_all_attempts": 0,
+  "final_cleared_flags": 0,
+  "retried_texts": 0,
+  "latency_ms_median": 2354.3,
+  "latency_ms_p95": 9059.4,
+  "complete_language_pairs": 7,
+  "pairs_with_service_level_disagreement": 1,
+  "by_category": {
+    "digit_amputation": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 16,
+      "checks_correct": 16
+    },
+    "minor_bleeding": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 16,
+      "checks_correct": 15
+    },
+    "machinery_entrapment": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 12,
+      "checks_correct": 12
+    },
+    "severe_bleeding": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 12,
+      "checks_correct": 12
+    },
+    "weapon_assault": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 14,
+      "checks_correct": 14
+    },
+    "flames_visible": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 14,
+      "checks_correct": 14
+    },
+    "patient_present": {
+      "texts": 2,
+      "target_correct": 2,
+      "checks": 16,
+      "checks_correct": 14
+    }
+  },
+  "by_language": {
+    "ar-EG": {
+      "texts": 7,
+      "target_correct": 7,
+      "checks": 50,
+      "checks_correct": 48
+    },
+    "en": {
+      "texts": 7,
+      "target_correct": 7,
+      "checks": 50,
+      "checks_correct": 49
+    }
+  }
+}

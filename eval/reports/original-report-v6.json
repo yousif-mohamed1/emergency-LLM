@@ -1,0 +1,99 @@
+{
+  "advisory_only": true,
+  "services": {
+    "ambulance": {
+      "level": "CRITICAL",
+      "recommendation": "Send now.",
+      "rules_fired": [
+        "AMB-02",
+        "AMB-04"
+      ],
+      "evidence": {
+        "responds_to_voice": "and not responding",
+        "severe_bleeding": "alot of peopel hurt bleeding"
+      }
+    },
+    "fire": {
+      "level": "NONE",
+      "recommendation": "No fire rule matched. Confirm the need with the dispatcher.",
+      "rules_fired": [],
+      "evidence": {}
+    },
+    "police": {
+      "level": "CRITICAL",
+      "recommendation": "Send now. Other services wait until the scene is safe.",
+      "rules_fired": [
+        "POL-01"
+      ],
+      "evidence": {
+        "weapon_present": "their is a man with a knive running towward me",
+        "violence_in_progress": "their is a man with a knive running towward me",
+        "threat_to_kill": "their is a man with a knive running towward me"
+      }
+    }
+  },
+  "overall_level": "CRITICAL",
+  "rules_version": "v1.1-review-alerts",
+  "rules_status": "draft",
+  "ambulance_send_recommended": true,
+  "flags": {
+    "responds_to_voice": {
+      "value": "no",
+      "evidence": "and not responding",
+      "said_by_caller": true
+    },
+    "severe_bleeding": {
+      "value": "yes",
+      "evidence": "alot of peopel hurt bleeding",
+      "said_by_caller": true
+    },
+    "location_type": {
+      "value": "vehicle",
+      "evidence": "their is and accident on the ring road",
+      "said_by_caller": true
+    },
+    "violence_in_progress": {
+      "value": "yes",
+      "evidence": "their is a man with a knive running towward me",
+      "said_by_caller": true
+    },
+    "weapon_present": {
+      "value": "yes",
+      "evidence": "their is a man with a knive running towward me",
+      "said_by_caller": true
+    },
+    "threat_to_kill": {
+      "value": "yes",
+      "evidence": "their is a man with a knive running towward me",
+      "said_by_caller": true
+    }
+  },
+  "questions_to_ask": [
+    "Where exactly is the incident?",
+    "What happened?"
+  ],
+  "notes": [
+    "Advisory research prototype; a human dispatcher decides. NONE means no rule matched, not confirmed safety.",
+    "Ambulance to wait nearby until the scene is safe."
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "Rules are provisional: the source rubric is still marked draft.",
+    "Missing or unconfirmed location_given; urgency is not lowered.",
+    "Missing or unconfirmed has_usable_detail; urgency is not lowered."
+  ],
+  "cleared_flags": [],
+  "incident_id": "d379b9f8-bcb8-423f-935b-9dc6aad1dfe9",
+  "source": "text",
+  "turn": 1,
+  "timestamp": "2026-11-19T02:02:13.217415+00:00",
+  "language": "en",
+  "report": "their is and accident on the ring road  that alot of peopel hurt bleeding and not responding and their is a man with a knive running towward me ",
+  "model": {
+    "name": "qwen3:4b-q4_K_M",
+    "prompt_version": "v6",
+    "rules_version": "v1.1-review-alerts",
+    "fallback_used": false
+  },
+  "latency_ms": 2939
+}

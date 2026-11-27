@@ -1,0 +1,397 @@
+{
+  "node_count": 458,
+  "unverified_node_count": 0,
+  "raw_edge_count": 1362,
+  "non_object_edges": 0,
+  "missing_endpoint_edges": 0,
+  "dangling_endpoint_edges": 129,
+  "external_reference_edges": 0,
+  "self_loop_edges": 1,
+  "valid_candidate_edges": 1233,
+  "exact_duplicate_edges": 0,
+  "directed_unique_endpoint_pairs": 801,
+  "directed_same_endpoint_collapsed_edges": 432,
+  "undirected_unique_endpoint_pairs": 799,
+  "undirected_same_endpoint_collapsed_edges": 434,
+  "same_endpoint_group_count": 61,
+  "relation_variant_groups": 12,
+  "source_file_variant_groups": 0,
+  "source_location_variant_groups": 48,
+  "context_variant_groups": 1,
+  "post_build_graph_type": "Graph",
+  "post_build_node_count": 489,
+  "post_build_edge_count": 925,
+  "post_build_error": "",
+  "producer_suppression": {
+    "path": "C:\\Users\\sushi\\AppData\\Roaming\\uv\\tools\\graphifyy\\Lib\\site-packages\\graphify\\extract.py",
+    "total_sites": 12,
+    "sites": [
+      {
+        "line": 1907,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+      },
+      {
+        "line": 2602,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+      },
+      {
+        "line": 2604,
+        "name": "seen_doc_refs",
+        "tuple_arity": 0,
+        "sample": "seen_doc_refs: set[str] = set()"
+      },
+      {
+        "line": 3271,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = {n[\"id\"] for n in nodes}"
+      },
+      {
+        "line": 3418,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids = {n.get(\"id\") for n in nodes}"
+      },
+      {
+        "line": 5168,
+        "name": "seen_keys",
+        "tuple_arity": 0,
+        "sample": "seen_keys: set[tuple] = set()"
+      },
+      {
+        "line": 5354,
+        "name": "seen_keys",
+        "tuple_arity": 0,
+        "sample": "seen_keys: set[tuple] = set()"
+      },
+      {
+        "line": 10157,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 10265,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 10344,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 10869,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 10870,
+        "name": "seen_edges",
+        "tuple_arity": 4,
+        "sample": "seen_edges: set[tuple[str, str, str, str | None]] = set()"
+      }
+    ],
+    "error": ""
+  },
+  "examples": [
+    {
+      "source": "config_rules_rules_when",
+      "target": "config_rules_when_all",
+      "edge_count": 95,
+      "relations": [
+        "contains"
+      ],
+      "source_files": [
+        "config/rules.yaml"
+      ],
+      "source_locations": [
+        "L101",
+        "L107",
+        "L113",
+        "L114",
+        "L120",
+        "L126",
+        "L127",
+        "L133",
+        "L134",
+        "L140",
+        "L141",
+        "L142",
+        "L143",
+        "L144",
+        "L145",
+        "L146",
+        "L153",
+        "L155",
+        "L162",
+        "L163",
+        "L164",
+        "L165",
+        "L166",
+        "L167",
+        "L168",
+        "L169",
+        "L170",
+        "L171",
+        "L172",
+        "L173",
+        "L179",
+        "L180",
+        "L181",
+        "L182",
+        "L188",
+        "L194",
+        "L200",
+        "L201",
+        "L202",
+        "L203",
+        "L210",
+        "L211",
+        "L212",
+        "L214",
+        "L221",
+        "L222",
+        "L223",
+        "L224",
+        "L230",
+        "L231",
+        "L232",
+        "L238",
+        "L244",
+        "L245",
+        "L251",
+        "L252",
+        "L253",
+        "L254",
+        "L255",
+        "L256",
+        "L262",
+        "L263",
+        "L264",
+        "L265",
+        "L266",
+        "L272",
+        "L273",
+        "L274",
+        "L275",
+        "L276",
+        "L277",
+        "L278",
+        "L279",
+        "L280",
+        "L281",
+        "L282",
+        "L283",
+        "L284",
+        "L285",
+        "L291",
+        "L292",
+        "L298",
+        "L299",
+        "L300",
+        "L301",
+        "L302",
+        "L308",
+        "L68",
+        "L74",
+        "L80",
+        "L86",
+        "L87",
+        "L88",
+        "L89",
+        "L95"
+      ],
+      "contexts": [
+        ""
+      ]
+    },
+    {
+      "source": "config_rules_rules",
+      "target": "config_rules_rules_id",
+      "edge_count": 29,
+      "relations": [
+        "contains"
+      ],
+      "source_files": [
+        "config/rules.yaml"
+      ],
+      "source_locations": [
+        "L102",
+        "L108",
+        "L115",
+        "L121",
+        "L128",
+        "L135",
+        "L147",
+        "L157",
+        "L174",
+        "L183",
+        "L189",
+        "L195",
+        "L204",
+        "L216",
+        "L225",
+        "L233",
+        "L239",
+        "L246",
+        "L257",
+        "L267",
+        "L286",
+        "L293",
+        "L303",
+        "L63",
+        "L69",
+        "L75",
+        "L81",
+        "L90",
+        "L96"
+      ],
+      "contexts": [
+        ""
+      ]
+    },
+    {
+      "source": "config_rules_rules",
+      "target": "config_rules_rules_service",
+      "edge_count": 29,
+      "relations": [
+        "contains"
+      ],
+      "source_files": [
+        "config/rules.yaml"
+      ],
+      "source_locations": [
+        "L103",
+        "L109",
+        "L116",
+        "L122",
+        "L129",
+        "L136",
+        "L148",
+        "L158",
+        "L175",
+        "L184",
+        "L190",
+        "L196",
+        "L205",
+        "L217",
+        "L226",
+        "L234",
+        "L240",
+        "L247",
+        "L258",
+        "L268",
+        "L287",
+        "L294",
+        "L304",
+        "L64",
+        "L70",
+        "L76",
+        "L82",
+        "L91",
+        "L97"
+      ],
+      "contexts": [
+        ""
+      ]
+    },
+    {
+      "source": "config_rules_rules",
+      "target": "config_rules_rules_level",
+      "edge_count": 29,
+      "relations": [
+        "contains"
+      ],
+      "source_files": [
+        "config/rules.yaml"
+      ],
+      "source_locations": [
+        "L104",
+        "L110",
+        "L117",
+        "L123",
+        "L130",
+        "L137",
+        "L149",
+        "L159",
+        "L176",
+        "L185",
+        "L191",
+        "L197",
+        "L206",
+        "L218",
+        "L227",
+        "L235",
+        "L241",
+        "L248",
+        "L259",
+        "L269",
+        "L288",
+        "L295",
+        "L305",
+        "L65",
+        "L71",
+        "L77",
+        "L83",
+        "L92",
+        "L98"
+      ],
+      "contexts": [
+        ""
+      ]
+    },
+    {
+      "source": "config_rules_rules",
+      "target": "config_rules_rules_description",
+      "edge_count": 29,
+      "relations": [
+        "contains"
+      ],
+      "source_files": [
+        "config/rules.yaml"
+      ],
+      "source_locations": [
+        "L105",
+        "L111",
+        "L118",
+        "L124",
+        "L131",
+        "L138",
+        "L150",
+        "L160",
+        "L177",
+        "L186",
+        "L192",
+        "L198",
+        "L207",
+        "L219",
+        "L228",
+        "L236",
+        "L242",
+        "L249",
+        "L260",
+        "L270",
+        "L289",
+        "L296",
+        "L306",
+        "L66",
+        "L72",
+        "L78",
+        "L84",
+        "L93",
+        "L99"
+      ],
+      "contexts": [
+        ""
+      ]
+    }
+  ]
+}

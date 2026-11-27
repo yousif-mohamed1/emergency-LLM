@@ -1,0 +1,60 @@
+﻿{
+    "full_training_launched":  false,
+    "reason":  "Both trials exceeded 20 seconds per steady-state step. Stopped after timing four steps, before validation completed.",
+    "trials":  [
+                   {
+                       "max_length":  3072,
+                       "rank":  8,
+                       "accumulation":  1,
+                       "step_timings":  [
+                                            {
+                                                "step":  1,
+                                                "seconds":  97.12054750000061
+                                            },
+                                            {
+                                                "step":  2,
+                                                "seconds":  146.1798289999997
+                                            },
+                                            {
+                                                "step":  3,
+                                                "seconds":  107.62025840000024
+                                            },
+                                            {
+                                                "step":  4,
+                                                "seconds":  108.58086129999992
+                                            }
+                                        ],
+                       "sampled_peak_dedicated_gpu_mib":  5988,
+                       "steady_step_mean_seconds":  120.79364956666662,
+                       "passed":  false
+                   },
+                   {
+                       "max_length":  2560,
+                       "rank":  8,
+                       "accumulation":  1,
+                       "step_timings":  [
+                                            {
+                                                "step":  1,
+                                                "seconds":  99.65915390000009
+                                            },
+                                            {
+                                                "step":  2,
+                                                "seconds":  104.12917429999925
+                                            },
+                                            {
+                                                "step":  3,
+                                                "seconds":  103.2683591999994
+                                            },
+                                            {
+                                                "step":  4,
+                                                "seconds":  98.15954599999986
+                                            }
+                                        ],
+                       "sampled_peak_dedicated_gpu_mib":  5986,
+                       "steady_step_mean_seconds":  101.85235983333284,
+                       "passed":  false
+                   }
+               ],
+    "script_change":  "warmup_ratio=0.05 replaced with warmup_steps=0.05 for installed Transformers",
+    "memory_measurement":  "nvidia-smi memory.used, sampled approximately once per second; whole-device dedicated memory"
+}

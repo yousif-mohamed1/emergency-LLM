@@ -1,0 +1,7 @@
+# Training only (the data tools and eval need just the main project's dependencies).
+# Install torch first from the CUDA index:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.51
+peft>=0.15
+accelerate>=1.6
+bitsandbytes>=0.46

@@ -1,0 +1,57 @@
+{
+  "built_utc": "2026-11-20T15:29:33.027874+00:00",
+  "seed": 13,
+  "source_scenarios": 314,
+  "train_examples": 1896,
+  "train_renamed": 147,
+  "validation_examples": 48,
+  "validation_templates": [
+    "a-asthma-at-school",
+    "a-drug-overdose-roommate",
+    "a-labour-premature",
+    "a-sleeping-pills-overdose",
+    "b-basketball-nosebleed",
+    "b-demolition-wall-pinned",
+    "b-household-chemical-fumes",
+    "b-solvent-fumes-spill",
+    "c-car-tree-trapped-unresponsive",
+    "c-head-on-pinned-breathing",
+    "c-radiator-scald-after-crash",
+    "c-vehicle-fire-occupants-out",
+    "d-chlorine-fumes-worker",
+    "d-fuel-tank-worker-collapsed",
+    "d-oven-flashback-face-burn",
+    "d-workshop-live-cable-shock",
+    "e-bus-groping",
+    "e-cylinder-delivery-contrast",
+    "e-stadium-stones",
+    "f-co-alarm-unsure",
+    "f-mixed-english-chemical-eyes",
+    "f-rambling-seafood-allergy",
+    "hypothetical-shock-question"
+  ],
+  "eval_cases": {
+    "validation": 48,
+    "heldout_flags": 106,
+    "changed_definitions": 16
+  },
+  "holdout_flags": [
+    "animal_bite",
+    "choking",
+    "diabetes_related_problem",
+    "heat_exposure",
+    "hit_and_run",
+    "in_tunnel",
+    "lift_entrapment",
+    "suspicious_package",
+    "victim_count",
+    "water_flooding"
+  ],
+  "novelty": {
+    "prior_reference_strings": 847,
+    "texts_checked": 644,
+    "normalized_duplicates": 0,
+    "near_matches_for_review": [],
+    "limit": "Lexical screening only; semantic novelty and absence from pretraining are not guaranteed."
+  }
+}

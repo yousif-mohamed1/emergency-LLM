@@ -1,0 +1,15 @@
+{
+  "flags": [
+    "animal_bite",
+    "lift_entrapment",
+    "heat_exposure",
+    "suspicious_package",
+    "hit_and_run",
+    "water_flooding",
+    "diabetes_related_problem",
+    "in_tunnel",
+    "choking",
+    "victim_count"
+  ],
+  "note": "These flags never appear in a training prompt. A source record with a known value for any of them goes to the held-out-flag test set only. eval/seen-reports.jsonl (which includes the frozen fresh-2026-11-18 batch) is checked so no evaluation text is reused for training. After the comparison is finished, a final production run may train on all flags."
+}

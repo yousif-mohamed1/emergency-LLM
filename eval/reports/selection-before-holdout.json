@@ -1,0 +1,188 @@
+{
+  "selected_prompt": "v5",
+  "selected_before_holdout_inference": true,
+  "reason": "Highest selected-check match count, improved arson/weapon target extraction and fewer configured critical-trigger flag misses than the expanded-v2 baseline; residual failures remain. No clinical pass claim.",
+  "comparison": {
+    "expanded-v2-development": {
+      "checks_matched": 337,
+      "checks": 434,
+      "target_matched": 104,
+      "extraction_failures": 3,
+      "critical_rule_flag_checks": 32,
+      "critical_rule_flag_misses": 9,
+      "misses": [
+        [
+          "FRESH-20261118-026",
+          "en",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-026",
+          "ar-EG",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-092",
+          "en",
+          "violence_in_progress"
+        ],
+        [
+          "FRESH-20261118-092",
+          "en",
+          "gunshot_or_stab"
+        ],
+        [
+          "FRESH-20261118-092",
+          "ar-EG",
+          "violence_in_progress"
+        ],
+        [
+          "FRESH-20261118-092",
+          "ar-EG",
+          "gunshot_or_stab"
+        ],
+        [
+          "FRESH-20261118-093",
+          "en",
+          "violence_in_progress"
+        ],
+        [
+          "FRESH-20261118-093",
+          "ar-EG",
+          "weapon_present"
+        ],
+        [
+          "FRESH-20261118-093",
+          "ar-EG",
+          "violence_in_progress"
+        ]
+      ]
+    },
+    "v3-development": {
+      "checks_matched": 325,
+      "checks": 434,
+      "target_matched": 93,
+      "extraction_failures": 11,
+      "critical_rule_flag_checks": 32,
+      "critical_rule_flag_misses": 7,
+      "misses": [
+        [
+          "FRESH-20261118-026",
+          "en",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-026",
+          "ar-EG",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-028",
+          "en",
+          "responds_to_voice"
+        ],
+        [
+          "FRESH-20261118-059",
+          "ar-EG",
+          "responds_to_voice"
+        ],
+        [
+          "FRESH-20261118-067",
+          "ar-EG",
+          "threat_to_kill"
+        ],
+        [
+          "FRESH-20261118-093",
+          "en",
+          "weapon_present"
+        ],
+        [
+          "FRESH-20261118-093",
+          "en",
+          "violence_in_progress"
+        ]
+      ]
+    },
+    "v4-development": {
+      "checks_matched": 371,
+      "checks": 434,
+      "target_matched": 105,
+      "extraction_failures": 3,
+      "critical_rule_flag_checks": 32,
+      "critical_rule_flag_misses": 7,
+      "misses": [
+        [
+          "FRESH-20261118-026",
+          "en",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-026",
+          "ar-EG",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-059",
+          "ar-EG",
+          "responds_to_voice"
+        ],
+        [
+          "FRESH-20261118-067",
+          "ar-EG",
+          "threat_to_kill"
+        ],
+        [
+          "FRESH-20261118-092",
+          "ar-EG",
+          "weapon_present"
+        ],
+        [
+          "FRESH-20261118-092",
+          "ar-EG",
+          "violence_in_progress"
+        ],
+        [
+          "FRESH-20261118-092",
+          "ar-EG",
+          "gunshot_or_stab"
+        ]
+      ]
+    },
+    "v5-development": {
+      "checks_matched": 373,
+      "checks": 434,
+      "target_matched": 109,
+      "extraction_failures": 2,
+      "critical_rule_flag_checks": 32,
+      "critical_rule_flag_misses": 5,
+      "misses": [
+        [
+          "FRESH-20261118-026",
+          "ar-EG",
+          "severe_bleeding"
+        ],
+        [
+          "FRESH-20261118-059",
+          "ar-EG",
+          "responds_to_voice"
+        ],
+        [
+          "FRESH-20261118-067",
+          "ar-EG",
+          "threat_to_kill"
+        ],
+        [
+          "FRESH-20261118-092",
+          "en",
+          "gunshot_or_stab"
+        ],
+        [
+          "FRESH-20261118-092",
+          "ar-EG",
+          "gunshot_or_stab"
+        ]
+      ]
+    }
+  },
+  "dataset_sha256": "6bcdf3e44a22bc87a0e7a2ef4fe375bcf16327fb5905642eb3b5f563e3c1e947"
+}

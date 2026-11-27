@@ -1,0 +1,114 @@
+{
+  "status": "PROVISIONAL synthetic partial-annotation results; not clinical accuracy",
+  "texts": 140,
+  "extraction_successes": 137,
+  "extraction_failures": 3,
+  "target_counts": {
+    "yes_total": 92,
+    "yes_correct": 73,
+    "no_total": 24,
+    "no_correct": 19,
+    "unknown_total": 24,
+    "unknown_correct": 12
+  },
+  "checks": 434,
+  "checks_correct": 337,
+  "texts_with_all_annotated_checks_correct": 68,
+  "false_assertions_on_expected_unknown": 29,
+  "raw_known_observations_all_attempts": 627,
+  "raw_nonverbatim_quotes_all_attempts": 47,
+  "final_cleared_flags": 39,
+  "retried_texts": 29,
+  "latency_ms_median": 2196.9,
+  "latency_ms_p95": 6446.0,
+  "complete_language_pairs": 67,
+  "pairs_with_service_level_disagreement": 24,
+  "by_category": {
+    "allergy_reported": {
+      "texts": 12,
+      "target_correct": 10,
+      "checks": 36,
+      "checks_correct": 29
+    },
+    "animal_bite": {
+      "texts": 12,
+      "target_correct": 9,
+      "checks": 36,
+      "checks_correct": 30
+    },
+    "heat_exposure": {
+      "texts": 12,
+      "target_correct": 9,
+      "checks": 36,
+      "checks_correct": 27
+    },
+    "pregnancy_bleeding": {
+      "texts": 12,
+      "target_correct": 10,
+      "checks": 38,
+      "checks_correct": 30
+    },
+    "diabetes_related_problem": {
+      "texts": 12,
+      "target_correct": 10,
+      "checks": 36,
+      "checks_correct": 33
+    },
+    "water_flooding": {
+      "texts": 12,
+      "target_correct": 11,
+      "checks": 38,
+      "checks_correct": 32
+    },
+    "chemical_spill": {
+      "texts": 12,
+      "target_correct": 8,
+      "checks": 38,
+      "checks_correct": 30
+    },
+    "lift_entrapment": {
+      "texts": 12,
+      "target_correct": 12,
+      "checks": 36,
+      "checks_correct": 27
+    },
+    "stalking_or_harassment": {
+      "texts": 12,
+      "target_correct": 6,
+      "checks": 36,
+      "checks_correct": 24
+    },
+    "suspicious_package": {
+      "texts": 12,
+      "target_correct": 10,
+      "checks": 36,
+      "checks_correct": 32
+    },
+    "arson_attempt": {
+      "texts": 10,
+      "target_correct": 6,
+      "checks": 30,
+      "checks_correct": 22
+    },
+    "weapon_assault": {
+      "texts": 10,
+      "target_correct": 3,
+      "checks": 38,
+      "checks_correct": 21
+    }
+  },
+  "by_language": {
+    "en": {
+      "texts": 70,
+      "target_correct": 55,
+      "checks": 217,
+      "checks_correct": 171
+    },
+    "ar-EG": {
+      "texts": 70,
+      "target_correct": 49,
+      "checks": 217,
+      "checks_correct": 166
+    }
+  }
+}

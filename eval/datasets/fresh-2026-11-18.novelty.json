@@ -1,0 +1,7 @@
+{
+  "prior_reference_strings": 368,
+  "texts_checked": 200,
+  "normalized_duplicates": 0,
+  "near_matches_for_review": [],
+  "limit": "Lexical screening only; semantic novelty and absence from pretraining are not guaranteed."
+}

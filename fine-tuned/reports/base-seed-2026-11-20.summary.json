@@ -1,0 +1,60 @@
+{
+  "model": "qwen3:4b-q4_K_M",
+  "finished_utc": "2026-11-20T15:17:02.492124+00:00",
+  "cases": [
+    "fine-tuned\\data\\eval_validation.jsonl",
+    "fine-tuned\\data\\eval_heldout_flags.jsonl",
+    "fine-tuned\\data\\eval_changed_definitions.jsonl"
+  ],
+  "total": {
+    "checks": 168,
+    "correct": 121,
+    "targets": 40,
+    "targets_correct": 25,
+    "false_positives": 18,
+    "misses": 29,
+    "nonverbatim_quotes": 1,
+    "texts": 26,
+    "texts_all_correct": 6,
+    "errors": 0
+  },
+  "by_set": {
+    "validation": {
+      "checks": 32,
+      "correct": 28,
+      "targets": 14,
+      "targets_correct": 10,
+      "false_positives": 0,
+      "misses": 4,
+      "nonverbatim_quotes": 0,
+      "texts": 2,
+      "texts_all_correct": 0,
+      "errors": 0
+    },
+    "heldout_flags": {
+      "checks": 120,
+      "correct": 87,
+      "targets": 10,
+      "targets_correct": 9,
+      "false_positives": 10,
+      "misses": 23,
+      "nonverbatim_quotes": 1,
+      "texts": 8,
+      "texts_all_correct": 0,
+      "errors": 0
+    },
+    "changed_definitions": {
+      "checks": 16,
+      "correct": 6,
+      "targets": 16,
+      "targets_correct": 6,
+      "false_positives": 8,
+      "misses": 2,
+      "nonverbatim_quotes": 0,
+      "texts": 16,
+      "texts_all_correct": 6,
+      "errors": 0
+    }
+  },
+  "note": "Synthetic, provisional; one attempt per case without the app's retry and evidence cleanup."
+}

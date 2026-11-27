@@ -1,0 +1,90 @@
+{
+  "advisory_only": true,
+  "services": {
+    "ambulance": {
+      "level": "NONE",
+      "recommendation": "No ambulance rule matched. Confirm the need with the dispatcher.",
+      "rules_fired": [],
+      "evidence": {}
+    },
+    "fire": {
+      "level": "NONE",
+      "recommendation": "No fire rule matched. Confirm the need with the dispatcher.",
+      "rules_fired": [],
+      "evidence": {}
+    },
+    "police": {
+      "level": "CRITICAL",
+      "recommendation": "Send now. Other services wait until the scene is safe.",
+      "rules_fired": [
+        "POL-01"
+      ],
+      "evidence": {
+        "weapon_present": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+        "violence_in_progress": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+        "threat_to_harm": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+        "arson_attempt": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع"
+      }
+    }
+  },
+  "overall_level": "CRITICAL",
+  "rules_version": "v1.2-intentional-harm",
+  "rules_status": "draft",
+  "ambulance_send_recommended": false,
+  "flags": {
+    "location_type": {
+      "value": "outdoors",
+      "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+      "said_by_caller": true
+    },
+    "violence_in_progress": {
+      "value": "yes",
+      "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+      "said_by_caller": true
+    },
+    "weapon_present": {
+      "value": "yes",
+      "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+      "said_by_caller": true
+    },
+    "threat_to_harm": {
+      "value": "yes",
+      "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+      "said_by_caller": true
+    },
+    "arson_attempt": {
+      "value": "yes",
+      "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+      "said_by_caller": true
+    }
+  },
+  "questions_to_ask": [
+    "الحادثة فين بالظبط؟",
+    "إيه اللي حصل؟"
+  ],
+  "notes": [
+    "Advisory research prototype; a human dispatcher decides. NONE means no rule matched, not confirmed safety.",
+    "Ambulance to wait nearby until the scene is safe."
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "Rules are provisional: the source rubric is still marked draft.",
+    "Missing or unconfirmed location_given; urgency is not lowered.",
+    "Missing or unconfirmed has_usable_detail; urgency is not lowered.",
+    "arson_attempt: Reported deliberate fire-setting needs dispatcher assessment; an attempt does not establish flames."
+  ],
+  "cleared_flags": [],
+  "incident_id": "e8be95f4-3da2-4553-9cff-d4310ad4dab0",
+  "source": "text",
+  "turn": 1,
+  "timestamp": "2026-11-19T02:17:39.350360+00:00",
+  "language": "ar-EG",
+  "report": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع ",
+  "model": {
+    "name": "qwen3:4b-q4_K_M",
+    "prompt_version": "v8",
+    "rules_version": "v1.2-intentional-harm",
+    "fallback_used": false
+  },
+  "latency_ms": 4342
+}

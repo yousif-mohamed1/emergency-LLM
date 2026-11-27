@@ -1,0 +1,200 @@
+{
+  "expanded-v2-development": {
+    "checks": 32,
+    "misses": [
+      {
+        "id": "FRESH-20261118-026",
+        "language": "en",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-026",
+        "language": "ar-EG",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "en",
+        "flag": "violence_in_progress"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "en",
+        "flag": "gunshot_or_stab"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "violence_in_progress"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "gunshot_or_stab"
+      },
+      {
+        "id": "FRESH-20261118-093",
+        "language": "en",
+        "flag": "violence_in_progress"
+      },
+      {
+        "id": "FRESH-20261118-093",
+        "language": "ar-EG",
+        "flag": "weapon_present"
+      },
+      {
+        "id": "FRESH-20261118-093",
+        "language": "ar-EG",
+        "flag": "violence_in_progress"
+      }
+    ]
+  },
+  "v3-development": {
+    "checks": 32,
+    "misses": [
+      {
+        "id": "FRESH-20261118-026",
+        "language": "en",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-026",
+        "language": "ar-EG",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-028",
+        "language": "en",
+        "flag": "responds_to_voice"
+      },
+      {
+        "id": "FRESH-20261118-059",
+        "language": "ar-EG",
+        "flag": "responds_to_voice"
+      },
+      {
+        "id": "FRESH-20261118-067",
+        "language": "ar-EG",
+        "flag": "threat_to_kill"
+      },
+      {
+        "id": "FRESH-20261118-093",
+        "language": "en",
+        "flag": "weapon_present"
+      },
+      {
+        "id": "FRESH-20261118-093",
+        "language": "en",
+        "flag": "violence_in_progress"
+      }
+    ]
+  },
+  "v4-development": {
+    "checks": 32,
+    "misses": [
+      {
+        "id": "FRESH-20261118-026",
+        "language": "en",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-026",
+        "language": "ar-EG",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-059",
+        "language": "ar-EG",
+        "flag": "responds_to_voice"
+      },
+      {
+        "id": "FRESH-20261118-067",
+        "language": "ar-EG",
+        "flag": "threat_to_kill"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "weapon_present"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "violence_in_progress"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "gunshot_or_stab"
+      }
+    ]
+  },
+  "v5-development": {
+    "checks": 32,
+    "misses": [
+      {
+        "id": "FRESH-20261118-026",
+        "language": "ar-EG",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-059",
+        "language": "ar-EG",
+        "flag": "responds_to_voice"
+      },
+      {
+        "id": "FRESH-20261118-067",
+        "language": "ar-EG",
+        "flag": "threat_to_kill"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "en",
+        "flag": "gunshot_or_stab"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "gunshot_or_stab"
+      }
+    ]
+  },
+  "v6-development": {
+    "checks": 32,
+    "misses": [
+      {
+        "id": "FRESH-20261118-026",
+        "language": "ar-EG",
+        "flag": "severe_bleeding"
+      },
+      {
+        "id": "FRESH-20261118-059",
+        "language": "ar-EG",
+        "flag": "responds_to_voice"
+      },
+      {
+        "id": "FRESH-20261118-067",
+        "language": "ar-EG",
+        "flag": "threat_to_kill"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "en",
+        "flag": "gunshot_or_stab"
+      },
+      {
+        "id": "FRESH-20261118-092",
+        "language": "ar-EG",
+        "flag": "gunshot_or_stab"
+      }
+    ]
+  },
+  "v5-holdout": {
+    "checks": 20,
+    "misses": []
+  },
+  "v6-holdout-verification": {
+    "checks": 20,
+    "misses": []
+  }
+}

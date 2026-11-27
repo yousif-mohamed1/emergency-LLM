@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAJDA · Report workspace</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#report">Skip to report</a>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">N</span><div>NAJDA <span lang="ar">نجدة</span><small>LOCAL REPORT WORKSPACE</small></div></div>
+    <span class="pill">Research prototype</span>
+  </header>
+  <main>
+    <div class="page-heading"><div><p class="eyebrow">REPORT → EVIDENCE → REVIEW</p><h1>Make the report clearer.</h1><p>Explore service recommendations grounded in the caller’s words.</p></div><div class="connection"><span id="connection" role="status">Checking local model…</span><button id="refresh" class="text-button" type="button">Check connection ↻</button></div></div>
+    <div class="workspace">
+      <section class="input-panel panel" aria-labelledby="input-title">
+        <div class="section-heading"><span class="step">01</span><h2 id="input-title">Caller report</h2></div>
+        <p class="muted">Use the caller’s original words, in English or Egyptian Arabic.</p>
+        <form id="report-form">
+          <label for="language">Report language</label>
+          <select id="language"><option value="en">English</option><option value="ar-EG">Egyptian Arabic · مصري</option></select>
+          <div class="label-row"><label for="report">What happened?</label><span id="count" class="muted">0 / 4,000</span></div>
+          <textarea id="report" dir="auto" rows="9" maxlength="4000" required placeholder="Write or paste the caller’s report here…" aria-describedby="report-help" spellcheck="false"></textarea>
+          <p id="report-help" class="hint">Short reports work best. Text stays on this computer.</p>
+          <div class="example-row"><span class="muted">Try an example</span><button type="button" id="example-en" class="chip">English</button><button type="button" id="example-ar" class="chip" lang="ar">مصري</button></div>
+          <button type="submit" id="analyze" class="primary">Analyze report <span aria-hidden="true">↗</span></button>
+          <button type="button" id="clear" class="text-button clear-button">Clear workspace</button>
+        </form>
+        <div class="runtime"><span class="eyebrow">ON THIS COMPUTER</span><div><span>Model</span><strong>Qwen3.5 · 4B</strong></div><div><span>Ambulance threshold</span><strong id="threshold">—</strong></div><div><span>Rules</span><strong id="policy">—</strong></div></div>
+        <p class="hint">Nothing is dispatched. A human dispatcher makes the decision. Reports are not saved automatically.</p>
+      </section>
+      <section class="output-panel" aria-labelledby="output-title">
+        <div class="output-heading"><div class="section-heading"><span class="step">02</span><h2 id="output-title">Advisory assessment</h2></div><button id="download" type="button" class="secondary" disabled>Export JSON ↓</button></div>
+        <div id="error" class="error" role="alert" hidden></div>
+        <div id="activity" class="activity panel" role="status" hidden><div class="pulse-line"></div><h3>Reading the caller’s report</h3><p id="elapsed">Extracting facts locally, then checking quotes and applying rules…</p><p class="hint">The first run can take longer while the model loads.</p></div>
+        <div id="empty" class="empty panel"><div class="empty-symbol" aria-hidden="true">≡</div><h3>The evidence comes first.</h3><p>Enter a report to see separate ambulance, fire and police recommendations, with the quotes behind them.</p><div class="empty-services"><span>01 Ambulance</span><span>02 Fire</span><span>03 Police</span></div><p class="hint">A matching quote is not proof of a correct interpretation. Always review the result.</p></div>
+        <div id="results" hidden>
+          <div class="result-summary"><div><span class="eyebrow">OVERALL PRIORITY</span><strong id="overall"></strong></div><span id="result-meta" class="muted"></span></div>
+          <p id="stale" class="notice" role="status" hidden>Report changed. Analyze again to update the assessment.</p>
+          <div id="services" class="services"></div>
+          <p class="hint">NONE means no rule matched. It does not confirm that a service is unnecessary.</p>
+          <section class="panel followup" aria-labelledby="questions-title"><h3 id="questions-title">Questions to ask next</h3><ol id="questions"></ol></section>
+          <section class="panel review" aria-labelledby="review-title"><div class="label-row"><h3 id="review-title">Human review</h3><span id="review-badge" class="pill"></span></div><ul id="review-list"></ul><div id="notes"></div></section>
+          <details class="panel evidence" open><summary>What the model understood <span id="note-count"></span></summary><p class="hint">Step 1: each phrase of the report and what it means, before any flag is chosen.</p><div id="understanding"></div></details>
+          <details class="panel evidence"><summary>Extracted observations <span id="flag-count"></span></summary><p class="hint">Quotes are checked verbatim. Missing observations remain unknown.</p><div id="flags"></div><p id="cleanup" class="hint"></p></details>
+          <details class="panel source"><summary>Report used for this assessment</summary><blockquote id="source-report" dir="auto"></blockquote></details>
+        </div>
+      </section>
+    </div>
+    <footer>NAJDA / TEXT TRIAGE <span>Local inference. Explainable rules. Human decisions.</span></footer>
+  </main>
+</body>
+</html>

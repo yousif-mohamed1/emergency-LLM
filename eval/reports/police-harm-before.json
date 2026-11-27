@@ -1,0 +1,78 @@
+{
+  "report": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+  "length": 69,
+  "raw": [
+    {
+      "model": "qwen3:4b-q4_K_M",
+      "created_at": "2026-11-19T02:11:49.6519081Z",
+      "message": {
+        "role": "assistant",
+        "content": "[{\"evidence\":\"فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع\",\"flag\":\"arson_attempt\",\"value\":\"yes\",\"said_by_caller\":true},{\"evidence\":\"فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع\",\"flag\":\"location_type\",\"value\":\"outdoors\",\"said_by_caller\":true}]"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 1622468400,
+      "load_duration": 6245300,
+      "prompt_eval_count": 3241,
+      "prompt_eval_cached_count": 3228,
+      "prompt_eval_duration": 54347000,
+      "eval_count": 109,
+      "eval_duration": 1531544000
+    }
+  ],
+  "result": {
+    "advisory_only": true,
+    "services": {
+      "ambulance": {
+        "level": "NONE",
+        "recommendation": "No ambulance rule matched. Confirm the need with the dispatcher.",
+        "rules_fired": [],
+        "evidence": {}
+      },
+      "fire": {
+        "level": "NONE",
+        "recommendation": "No fire rule matched. Confirm the need with the dispatcher.",
+        "rules_fired": [],
+        "evidence": {}
+      },
+      "police": {
+        "level": "NONE",
+        "recommendation": "No police rule matched. Confirm the need with the dispatcher.",
+        "rules_fired": [],
+        "evidence": {}
+      }
+    },
+    "overall_level": "NONE",
+    "rules_version": "v1.1-review-alerts",
+    "rules_status": "draft",
+    "ambulance_send_recommended": false,
+    "flags": {
+      "location_type": {
+        "value": "outdoors",
+        "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+        "said_by_caller": true
+      },
+      "arson_attempt": {
+        "value": "yes",
+        "evidence": "فيه واحد ماسك انبوبه وعاوز يولع في الشارع مفيش حد عارف يخرج من الشارع",
+        "said_by_caller": true
+      }
+    },
+    "questions_to_ask": [
+      "الحادثة فين بالظبط؟",
+      "إيه اللي حصل؟"
+    ],
+    "notes": [
+      "Advisory research prototype; a human dispatcher decides. NONE means no rule matched, not confirmed safety."
+    ],
+    "needs_human_review": true,
+    "review_reasons": [
+      "Rules are provisional: the source rubric is still marked draft.",
+      "Missing or unconfirmed location_given; urgency is not lowered.",
+      "Missing or unconfirmed has_usable_detail; urgency is not lowered.",
+      "No scoring rule matched; determine whether additional facts or an uncovered rubric case apply.",
+      "arson_attempt: Reported deliberate fire-setting needs dispatcher assessment; an attempt does not establish flames."
+    ],
+    "cleared_flags": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "started_utc": "2026-11-18T20:54:54.009239+00:00",
+  "dataset_sha256": "6bcdf3e44a22bc87a0e7a2ef4fe375bcf16327fb5905642eb3b5f563e3c1e947",
+  "model": "qwen3:4b-q4_K_M",
+  "prompt_version": "v5",
+  "code_sha256": {
+    "src\\najda\\evaluate.py": "ed042c131125b12520be677d4668a9c7e1f628fb8b36837f819e53a6740cd077",
+    "src\\najda\\extract.py": "625a4aa9a143e1f0ecbee2fe882ab2cbb3e72eb9b7bf0c79f4e2607a65e3c7c4",
+    "src\\najda\\load_data.py": "7b9d417ad6bd316793d680218b12f798931f1f38fe819e1daa9bb800c980eba7",
+    "src\\najda\\rules.py": "18bc084be4d1126199e80be35b41c94069f12a42ac7e26bddcd6f2bdf5bc8963",
+    "src\\najda\\schema.py": "8d932f8e1d19fdb307d09b06831eb205c0645c0173df1869dba0f1fa0cb27e3a",
+    "src\\najda\\smoke.py": "f1b67a285bec2998da7dc8945adfe3e212da34af1885d65952e4ea74aa7ab235",
+    "src\\najda\\web.py": "e89439a7eac941c31c47b803ea9e496738a9acc6bdab5473442a413c457c4f19",
+    "src\\najda\\prompt_v1.md": "fb8aedadf8ac8cfd3728ffc9c08be52db73b79ed7247e36be75314fc6f419b2c",
+    "src\\najda\\prompt_v2.md": "6e6262eaff7c06647885e98e67655fefcc54134659d5aead245b513e17963e57",
+    "src\\najda\\prompt_v3.md": "a84519589c65bdb0f675ec9d5144647a057493a69394de29db367980667f6ad0",
+    "src\\najda\\prompt_v4.md": "ffc9d6b70960cd5fc26b0689b6be6e4ea0c6adcb6e0d2f6b4bc772d600a35a36",
+    "src\\najda\\prompt_v5.md": "86cc89f31837053c387fc0cf986a36fca47b9a668cb5a89d477fb441c3eadae0",
+    "config\\recommendations.yaml": "66e1c3ea1a602a98922d42702e34a30ce8360578b21c0c75734c68309876f384",
+    "config\\rules.yaml": "0e378c2bf64ce431da54dfdcea99f7abdf2e6a149600ec582ec285d3f1344ec8"
+  },
+  "ollama_models": {
+    "models": [
+      {
+        "name": "qwen3:4b-q4_K_M",
+        "model": "qwen3:4b-q4_K_M",
+        "modified_at": "2026-11-16T19:02:25.1708654+02:00",
+        "size": 2620788260,
+        "digest": "2bfd38a7daaf4b1037efe517ccb73d1a3bbd4822cf89f1a82be1569050a114e0",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 2560,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "scenarios": 70,
+  "splits": {
+    "development": 70
+  }
+}

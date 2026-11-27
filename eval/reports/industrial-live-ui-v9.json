@@ -1,0 +1,75 @@
+{
+  "advisory_only": true,
+  "services": {
+    "ambulance": {
+      "level": "HIGH",
+      "recommendation": "Send. If the report is vague, confirm with one question first.",
+      "rules_fired": [
+        "AMB-14"
+      ],
+      "evidence": {
+        "machinery_entrapment": "دراع عامل لسه محشور بين بكر السير"
+      }
+    },
+    "fire": {
+      "level": "HIGH",
+      "recommendation": "Send.",
+      "rules_fired": [
+        "FIRE-07"
+      ],
+      "evidence": {
+        "machinery_entrapment": "دراع عامل لسه محشور بين بكر السير"
+      }
+    },
+    "police": {
+      "level": "NONE",
+      "recommendation": "No police rule matched. Confirm the need with the dispatcher.",
+      "rules_fired": [],
+      "evidence": {}
+    }
+  },
+  "overall_level": "HIGH",
+  "rules_version": "v1.3-industrial",
+  "rules_status": "draft",
+  "ambulance_send_recommended": true,
+  "flags": {
+    "machinery_entrapment": {
+      "value": "yes",
+      "evidence": "دراع عامل لسه محشور بين بكر السير",
+      "said_by_caller": true
+    },
+    "people_inside_or_trapped": {
+      "value": "yes",
+      "evidence": "دراع عامل لسه محشور بين بكر السير",
+      "said_by_caller": true
+    }
+  },
+  "questions_to_ask": [
+    "الحادثة فين بالظبط؟",
+    "إيه اللي حصل؟"
+  ],
+  "notes": [
+    "Advisory research prototype; a human dispatcher decides. NONE means no rule matched, not confirmed safety."
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "Rules are provisional: the source rubric is still marked draft.",
+    "Missing or unconfirmed location_given; urgency is not lowered.",
+    "Missing or unconfirmed has_usable_detail; urgency is not lowered.",
+    "machinery_entrapment: Machinery or load entrapment triggers draft HIGH ambulance and rescue rules; confirm injury and rescue details."
+  ],
+  "cleared_flags": [],
+  "incident_id": "0364484f-312c-4cf2-8815-e747c5def5fe",
+  "source": "text",
+  "turn": 1,
+  "timestamp": "2026-11-19T14:13:06.105742+00:00",
+  "language": "ar-EG",
+  "report": "في مصنع النسيج دراع عامل لسه محشور بين بكر السير.",
+  "model": {
+    "name": "qwen3:4b-q4_K_M",
+    "prompt_version": "v9",
+    "rules_version": "v1.3-industrial",
+    "fallback_used": false
+  },
+  "latency_ms": 1450
+}

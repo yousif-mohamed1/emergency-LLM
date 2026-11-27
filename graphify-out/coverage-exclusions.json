@@ -1,0 +1,147 @@
+[
+  {
+    "path": "Final V_1.xlsx",
+    "bytes": 316812,
+    "status": "original workbook converted to Markdown"
+  },
+  {
+    "path": "Setup-NAJDA.cmd",
+    "bytes": 499,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "Start-NAJDA.cmd",
+    "bytes": 196,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/seen-reports.jsonl",
+    "bytes": 58933,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "src/najda/ui/app.css",
+    "bytes": 8930,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/datasets/fresh-2026-11-18.tsv",
+    "bytes": 33266,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/digit-injury-v10-final.jsonl",
+    "bytes": 33208,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/digit-injury-v10.jsonl",
+    "bytes": 33011,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/expanded-v2-development.jsonl",
+    "bytes": 324487,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/Fresh-100-review.csv",
+    "bytes": 144473,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/industrial-v9-extraction.jsonl",
+    "bytes": 20733,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/industrial-v9-scoring.jsonl",
+    "bytes": 25644,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/police-harm-v7.jsonl",
+    "bytes": 44771,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/police-harm-v8.jsonl",
+    "bytes": 46264,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/v3-development.jsonl",
+    "bytes": 359250,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/v4-development.jsonl",
+    "bytes": 310602,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/v5-development.jsonl",
+    "bytes": 288883,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/v5-holdout.jsonl",
+    "bytes": 137526,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/v6-development.jsonl",
+    "bytes": 288362,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/v6-holdout-verification.jsonl",
+    "bytes": 130981,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/web-runtime-2026-11-19.stderr.log",
+    "bytes": 0,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/reports/web-runtime-2026-11-19.stdout.log",
+    "bytes": 69,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/before-expansion-2026-11-18.zip",
+    "bytes": 43012,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/expanded-v2-2026-11-18.zip",
+    "bytes": 51952,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/police-fix-v8-2026-11-19.zip",
+    "bytes": 70871,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/v3-2026-11-18.zip",
+    "bytes": 54422,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/v4-2026-11-18.zip",
+    "bytes": 57652,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/v5-2026-11-18.zip",
+    "bytes": 60503,
+    "status": "outside default extraction"
+  },
+  {
+    "path": "eval/snapshots/v6-2026-11-19.zip",
+    "bytes": 63145,
+    "status": "outside default extraction"
+  }
+]

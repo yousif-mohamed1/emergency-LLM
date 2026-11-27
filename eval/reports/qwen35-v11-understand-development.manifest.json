@@ -1,0 +1,62 @@
+{
+  "started_utc": "2026-11-27T08:59:09.593429+00:00",
+  "dataset_sha256": "6bcdf3e44a22bc87a0e7a2ef4fe375bcf16327fb5905642eb3b5f563e3c1e947",
+  "model": "qwen3.5:4b",
+  "prompt_version": "v11",
+  "code_sha256": {
+    "src\\najda\\evaluate.py": "e26cba560f7b61ce609f76dbcb17a1276fcb648888cbefa4e1b51cd80f7628dd",
+    "src\\najda\\extract.py": "3b5a962f72e7063ec18336bf69852103123e39641b5539cec9b3cae29f286f32",
+    "src\\najda\\load_data.py": "7b9d417ad6bd316793d680218b12f798931f1f38fe819e1daa9bb800c980eba7",
+    "src\\najda\\rules.py": "85e6efa6c19e00296b85458ddb436d422055f79110bdb5d3861c0a20ceb7aece",
+    "src\\najda\\schema.py": "6ea9bc7a42065b79b242774c67078aac5f340317999b6b2940b051e180dae4f3",
+    "src\\najda\\smoke.py": "428486b7bfc0deca6c7eadff27971902e73599c25ad2fb2c3d42dff564cbb287",
+    "src\\najda\\web.py": "4aabb07cbbc27859ce0f4e37b613456df58ebdb3afac7538607e5930878b53aa",
+    "src\\najda\\prompt_v1.md": "fb8aedadf8ac8cfd3728ffc9c08be52db73b79ed7247e36be75314fc6f419b2c",
+    "src\\najda\\prompt_v10.md": "1f034b2cc758ea359494fbf57439ecd03ea7bd1bb42ef8f0240bd6c696b75a99",
+    "src\\najda\\prompt_v11.md": "43ec2d17d264cb44f38c871c6d69651fc919723f514e7483e1eb57f1eb9b0b97",
+    "src\\najda\\prompt_v2.md": "6e6262eaff7c06647885e98e67655fefcc54134659d5aead245b513e17963e57",
+    "src\\najda\\prompt_v3.md": "a84519589c65bdb0f675ec9d5144647a057493a69394de29db367980667f6ad0",
+    "src\\najda\\prompt_v4.md": "ffc9d6b70960cd5fc26b0689b6be6e4ea0c6adcb6e0d2f6b4bc772d600a35a36",
+    "src\\najda\\prompt_v5.md": "86cc89f31837053c387fc0cf986a36fca47b9a668cb5a89d477fb441c3eadae0",
+    "src\\najda\\prompt_v6.md": "a7e1e6c7737d90467d26aeadcb7e3266cfa971c94a16d57ca732445d77fb0921",
+    "src\\najda\\prompt_v7.md": "25d342b00a2aab83cb93640a5ade7781b3ed1cbedc8577e017a564106b67b4ac",
+    "src\\najda\\prompt_v8.md": "666d7d0aefab77bafdfe9e4f0c7f129393e78ebbdc81c66c2cb10dbae4c50a5c",
+    "src\\najda\\prompt_v9.md": "e12bb8d63eee8dd5ddf55d856475ab98f7f5964d61f56a63f08bc1a9a0126bd1",
+    "config\\recommendations.yaml": "66e1c3ea1a602a98922d42702e34a30ce8360578b21c0c75734c68309876f384",
+    "config\\rules.yaml": "e6b6ab289dfe7a857ac9e6b2667e2bcb9a3312550363d4eb1290095f38d06883"
+  },
+  "ollama_models": {
+    "models": [
+      {
+        "name": "qwen3.5:4b",
+        "model": "qwen3.5:4b",
+        "modified_at": "2026-11-27T09:28:42.1951667+02:00",
+        "size": 3324173934,
+        "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+        "details": {
+          "parent_model": "model.gguf",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "4.2B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 262144,
+          "embedding_length": 2560,
+          "runner": "llamacpp"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "scenarios": 70,
+  "splits": {
+    "development": 70
+  }
+}
